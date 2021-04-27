@@ -17,8 +17,8 @@ or
 ```XML
 <Serilog>
   <MinimumLevel Default="Debug">
-    <Override Namespace="Microsoft">Warning</Override>
-    <Override Namespace="System">Warning</Override>
+    <Override Source="Microsoft">Warning</Override>
+    <Override Source="System">Warning</Override>
   </MinimumLevel>
 </Serilog>
 ```
@@ -41,7 +41,7 @@ or
     <Switch Name="MySwitch" Level="Warning" />
   </LevelSwitches>
   <MinimumLevel Default="Debug">
-    <Override Namespace="Microsoft" ControlledBy="MySwitch" />
+    <Override Source="Microsoft" ControlledBy="MySwitch" />
   </MinimumLevel>
 </Serilog>
 ```
