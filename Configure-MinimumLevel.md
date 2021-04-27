@@ -23,6 +23,19 @@ or
 </Serilog>
 ```
 
+or
+
+```XML
+<Serilog>
+  <LevelSwitches>
+    <Switch Name="MySwitch" Level="Warning" />
+  </LevelSwitches>
+  <MinimumLevel Default="Debug">
+    <Override Namespace="Microsoft" ControlledBy="MySwitch" />
+  </MinimumLevel>
+</Serilog>
+```
+
 # Controlled by switch
 ```XML
 <Serilog>
