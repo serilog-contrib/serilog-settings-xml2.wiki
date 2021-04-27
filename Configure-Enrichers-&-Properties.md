@@ -10,7 +10,7 @@ Enricher with zero arguments
 Enricher with simple argument types
 ```XML
 <Serilog>
-  <Enricher Name=""WithProperty"">
+  <Enricher Name="WithProperty">
     <Name>MyProperty</Name>
     <Value>123</Value>
   </Enricher>
@@ -21,7 +21,7 @@ Enricher using static values as arguments
 Pattern: <Namespace.Class>::<StaticProperty>, <Assembly>
 ```XML
 <Serilog>
-  <Enricher Name=""WithProperty"">
+  <Enricher Name="WithProperty">
     <Name>Serilog.Enrichers.ThreadNameEnricher::ThreadNamePropertyName, Serilog.Enrichers.Thread</Name>
     <Value>DefaultThread</Value>
   </Enricher>
