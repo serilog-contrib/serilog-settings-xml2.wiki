@@ -17,8 +17,7 @@ Enricher with simple argument types
 </Serilog>
 ```
 
-Enricher using static values as arguments
-Pattern: <Namespace.Class>::<StaticProperty>, <Assembly>
+Enricher using static values as arguments. Pattern: <Namespace.Class>::<StaticProperty>, <Assembly>
 ```XML
 <Serilog>
   <Enricher Name="WithProperty">
