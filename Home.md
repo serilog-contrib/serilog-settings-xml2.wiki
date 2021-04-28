@@ -90,9 +90,9 @@ Welcome to the serilog-settings-xml wiki. Please see sub pages for examples.
 </Serilog>
 ```
 Per rule 6, the tag `<ArrayParam>` is the name of a parameter of a WriteTo extension method called MySink.
-Each <Item> will be an item in the array/list. (The name of the tag actually doesn't matter. Choose somthing wise)
+Each `<Item>` will be an item in the array/list. (The name of the tag actually doesn't matter)
 
-9. You can even define `Object` bindings as parameters
+9. You can even define simple `Object` bindings as parameters
 ```XML
 <Serilog>
   <Using>MyAssembly</Using>
