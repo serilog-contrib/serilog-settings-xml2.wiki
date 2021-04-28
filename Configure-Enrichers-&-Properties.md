@@ -4,7 +4,7 @@ Enricher with zero arguments
 <Serilog>
   <Using>Serilog.Enrichers.Thread</Using>
   <Enricher Name="WithThreadId" />
-<\Serilog>
+</Serilog>
 ```
 
 Enricher with simple argument types
