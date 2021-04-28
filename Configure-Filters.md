@@ -9,6 +9,16 @@
 ```
 For filters see [Serilog.Expressions](https://github.com/serilog/serilog-expressions) or [Serilog.Filters.Expressions](https://github.com/serilog/serilog-filters-expressions)
 
+# Custom Filter
+```XML
+<Serilog>
+  <Using>Your.Assembly</Using>
+  <Filter Name="With">
+    <Filter>Your.Namespace.YourFilter, YourAssembly</Filter>
+  </Filter>
+</Serilog>
+```
+
 # Filter with Switch
 Requires [Serilog.Expressions](https://github.com/serilog/serilog-expressions) or [Serilog.Filters.Expressions](https://github.com/serilog/serilog-filters-expressions)
 ```XML
