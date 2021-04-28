@@ -27,7 +27,7 @@ or
 ```XML
 <Serilog>
   <LevelSwitches>
-    <Switch Name="MySwitch" Level="Information" />
+    <Switch Name="MySwitch">Information</Switch>
   </LevelSwitches>
   <MinimumLevel ControlledBy="MySwitch" />
 </Serilog>
