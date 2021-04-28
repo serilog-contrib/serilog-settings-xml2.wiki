@@ -18,7 +18,7 @@
   <WriteTo Name="Logger">
     <ConfigureLogger>
       <WriteTo Name="File">
-        <Path>/logs/FileLog.log</Path>
+        <Path>/logs/WarnLog.log</Path>
         <RestrictedToMinimumLevel>Warning</RestrictedToMinimumLevel>
       </WriteTo>
     </ConfigureLogger>
