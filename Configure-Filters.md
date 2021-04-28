@@ -2,7 +2,7 @@
 ```XML
 <Serilog>
   <Using>Serilog.Expressions</Using>
-  <Filter Name=""ByIncludingOnly"">
+  <Filter Name="ByIncludingOnly">
     <Expression>Prop = 42</Expression>
   </Filter>
 </Serilog>
