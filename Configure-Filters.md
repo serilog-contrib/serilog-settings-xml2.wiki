@@ -1,5 +1,4 @@
 # Filter
-See [Serilog.Expressions](https://github.com/serilog/serilog-expressions) or [Serilog.Filters.Expressions](https://github.com/serilog/serilog-filters-expressions)
 ```XML
 <Serilog>
   <Using>Serilog.Expressions</Using>
@@ -8,6 +7,7 @@ See [Serilog.Expressions](https://github.com/serilog/serilog-expressions) or [Se
   </Filter>
 </Serilog>
 ```
+For filters see [Serilog.Expressions](https://github.com/serilog/serilog-expressions) or [Serilog.Filters.Expressions](https://github.com/serilog/serilog-filters-expressions)
 
 # Filter with Switch
 Requires [Serilog.Expressions](https://github.com/serilog/serilog-expressions) or [Serilog.Filters.Expressions](https://github.com/serilog/serilog-filters-expressions)
