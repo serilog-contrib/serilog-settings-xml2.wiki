@@ -31,7 +31,7 @@ Enricher using static values as arguments. Pattern: <Namespace.Class>::<StaticPr
 ```XML
 <Serilog>
   <Property Name="MyProperty" Value="Property-Value" />
-<\Serilog>
+</Serilog>
 ```
 
 or
@@ -39,5 +39,5 @@ or
 ```XML
 <Serilog>
   <Property Name="MyProperty">Property-Value</Property>
-<\Serilog>
+</Serilog>
 ```
