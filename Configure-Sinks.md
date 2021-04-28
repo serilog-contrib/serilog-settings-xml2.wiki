@@ -22,7 +22,6 @@
         <RestrictedToMinimumLevel>Warning</RestrictedToMinimumLevel>
       </WriteTo>
     </ConfigureLogger>
-    <RestrictedToMinimumLevel>Warning</RestrictedToMinimumLevel>
   </WriteTo>
 </Serilog>
 ```
