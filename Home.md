@@ -45,15 +45,15 @@ Welcome to the serilog-settings-xml wiki. Please see sub pages for examples.
 </serilog>
 ```
 
-5. The `Name` attribute of Filter, Enricher, WriteTo, AuditTo and Destructure corelates to the extension method you would call to configure that extension
+5. The `Name` attribute of `Filter`, `Enrich`, `WriteTo`, `AuditTo` and `Destructure` corelates to the extension method you would call to configure that extension
 ```XML
 <Serilog>
   <Using>Serilog.Enrichers.Thread</Using>
-  <Enricher Name="WithThreadId" />
+  <Enrich Name="WithThreadId" />
 </Serilog>
 ```
 
-6. All parameters you would pass to an extension method are nested tags inside the Filter, Enricher, WriteTo, AuditTo and Destructure tag
+6. All parameters you would pass to an extension method are nested tags inside the `Filter`, `Enrich`, `WriteTo`, `AuditTo` and `Destructure` tag
 ```XML
 <Serilog>
   <Using>Serilog.Sinks.File</Using>
@@ -69,10 +69,10 @@ Welcome to the serilog-settings-xml wiki. Please see sub pages for examples.
 ```XML
 <Serilog>
   <Using>Serilog.Enrichers.Thread</Using>
-  <Enricher Name="WithProperty">
+  <Enrich Name="WithProperty">
     <Name>Serilog.Enrichers.ThreadNameEnricher::ThreadNamePropertyName, Serilog.Enrichers.Thread</Name>
     <Value>DefaultThread</Value>
-  </Enricher>
+  </Enrich>
 </Serilog>
 ```
 
