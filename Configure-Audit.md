@@ -1,5 +1,5 @@
 # Audit
-Works just like any Sink
+Works just like any [Sink](https://github.com/KhaosCoders/serilog-settings-xml/wiki/Configure-Sinks)
 ```XML
 <Serilog>
   <AuditTo Name="File">
