@@ -14,7 +14,7 @@ Welcome to the serilog-settings-xml wiki. Please see sub pages for examples.
  - [LevelSwitches](https://github.com/KhaosCoders/serilog-settings-xml/wiki/Configure-MinimumLevel#controlled-by-switch)
  - [FilterSwitches](https://github.com/KhaosCoders/serilog-settings-xml/wiki/Configure-Filters#filter-with-switch)
  - [MinimumLevel](https://github.com/KhaosCoders/serilog-settings-xml/wiki/Configure-MinimumLevel)
- - [Enricher](https://github.com/KhaosCoders/serilog-settings-xml/wiki/Configure-Enrichers-&-Properties)
+ - [Enrich](https://github.com/KhaosCoders/serilog-settings-xml/wiki/Configure-Enrichers-&-Properties)
  - [Property](https://github.com/KhaosCoders/serilog-settings-xml/wiki/Configure-Enrichers-&-Properties#property)
  - [Filter](https://github.com/KhaosCoders/serilog-settings-xml/wiki/Configure-Filters)
  - [Destructure](https://github.com/KhaosCoders/serilog-settings-xml/wiki/Configure-Destructure) 
